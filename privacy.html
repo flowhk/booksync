@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>booksync — Privacy policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { max-width: 42rem; margin: 4rem auto; padding: 0 1.25rem;
+         font: 16px/1.6 system-ui, -apple-system, sans-serif; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .date { color: #666; }
+  ul { padding-left: 1.2rem; }
+  footer { margin-top: 3rem; color: #666; font-size: .9rem; }
+</style>
+</head>
+<body>
+<h1>booksync — Privacy policy</h1>
+<p class="date">Last updated: 15 August 2026</p>
+
+<h2>Summary</h2>
+<p>
+  booksync is an internal tool used by one organisation to consolidate its own accounting
+  data. It has no public users, collects nothing from visitors to this site, and does not
+  share accounting data with anyone.
+</p>
+
+<h2>Who this covers</h2>
+<p>
+  booksync is not offered to the public and has no user accounts. The only people who
+  operate it are authorised staff of the organisation that owns the connected accounts.
+  This policy describes how data reached through those connections is handled.
+</p>
+
+<h2>What data is accessed</h2>
+<p>When connected to QuickBooks Online, booksync reads:</p>
+<ul>
+  <li>Company profile information (company name, country, fiscal year start)</li>
+  <li>Account balances and account names</li>
+  <li>Summary financial reports, such as profit and loss and balance sheet</li>
+  <li>Transaction counts and dates, used to check how current the books are</li>
+</ul>
+<p>
+  booksync does not request or store customer, employee, or payment card details. It does
+  not read bank account numbers or payment credentials.
+</p>
+
+<h2>What is not done</h2>
+<ul>
+  <li>No data is written back to QuickBooks Online or any other system of record.</li>
+  <li>No data is sold, rented, or shared with third parties.</li>
+  <li>No data is used for advertising, profiling, or model training.</li>
+  <li>No analytics, cookies, or trackers are used on this website.</li>
+</ul>
+
+<h2>Where data goes</h2>
+<p>
+  Retrieved data is processed on an operator's own computer and written to a private
+  spreadsheet controlled by the organisation, accessible only to people the organisation
+  has granted access. Data in transit is protected by HTTPS. No copy is sent to any
+  server operated by the makers of booksync, because there is no such server.
+</p>
+
+<h2>Credentials</h2>
+<p>
+  Access tokens are stored locally on the operator's computer in a file excluded from
+  version control. They are transmitted only to Intuit, in order to authenticate.
+</p>
+
+<h2>Retention</h2>
+<p>
+  Consolidated summaries are retained by the organisation for as long as they are useful
+  for internal reporting. Retrieved source data is not separately archived beyond those
+  summaries.
+</p>
+
+<h2>Revoking access</h2>
+<p>
+  Access can be withdrawn at any time from within QuickBooks Online, which immediately
+  invalidates the tokens. See the <a href="./disconnect.html">disconnect instructions</a>.
+</p>
+
+<h2>Contact</h2>
+<p>
+  Questions about this policy can be raised at
+  <a href="https://github.com/flowhk/booksync/issues">github.com/flowhk/booksync/issues</a>.
+</p>
+
+<footer>
+  <a href="./index.html">booksync</a> ·
+  <a href="./eula.html">Terms of use</a>
+</footer>
+</body>
+</html>
